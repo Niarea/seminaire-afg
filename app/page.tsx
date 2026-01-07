@@ -741,7 +741,7 @@ export default function Home() {
               alt="AFG Bank Logo"
               width={100}
               height={40}
-              className="h-8 w-auto mx-auto mb-4 brightness-0 invert"
+              className="h-8 w-auto mx-auto mb-4"
             />
             <p className="text-sm text-slate-400">
               &copy; 2026 AFG HOLDING - Séminaire DSSI
