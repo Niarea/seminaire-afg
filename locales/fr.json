@@ -1,0 +1,147 @@
+{
+  "nav": {
+    "home": "Accueil",
+    "agenda": "Agenda",
+    "speakers": "Intervenants",
+    "activities": "Activités",
+    "documents": "Documents",
+    "notifications": "Notifications"
+  },
+  "countdown": {
+    "comingSoon": "Bientôt...",
+    "date": "19 Jan 2026 • 08:00",
+    "days": "Jours",
+    "hours": "Heures",
+    "minutes": "Minutes",
+    "seconds": "Secondes"
+  },
+  "home": {
+    "title": "SEMINAIRE DSSI HOLDING",
+    "subtitle": "Gouvernance et Transformation Cyber : Cap 2030",
+    "viewAgenda": "Voir agenda",
+    "meetSpeakers": "Les Intervenants",
+    "dates": "19 - 27 Janvier 2026",
+    "location": "Assinie, Côte d'Ivoire",
+    "speakersCount": "6 intervenants",
+    "strategicAxes": "Axes stratégiques",
+    "strategicItem1": "- Schéma directeur 2026 - 2030",
+    "strategicItem2": "- Roadmap 2026",
+    "strategicItem3": "- Gouvernance Cyber",
+    "intensiveWorkshops": "Ateliers intensifs",
+    "workshopItem1": "- Conformité Réglementaire Cyber",
+    "workshopItem2": "- Sec By Design",
+    "workshopItem3": "- ISO 27005 - Cartographie des risques",
+    "workshopItem4": "- TPRM",
+    "workshopItem5": "- IAM",
+    "workshopItem6": "- Hacking Ethique",
+    "workshopItem7": "- PCA Cyber",
+    "cohesionMoments": "Moments de cohésion",
+    "cohesionItem1": "- Team Building",
+    "cohesionItem2": "- Activités outdoor afin de renforcer les liens et l'esprit d'équipe.",
+    "locationSection": "Localisation",
+    "hotelName": "Evannath Hôtel, Assinie - Côte d'Ivoire",
+    "viewOnMaps": "Voir sur Google Maps",
+    "backToTop": "Retour en haut"
+  },
+  "agenda": {
+    "title": "Agenda",
+    "schedule": "Horaire",
+    "program": "Programme",
+    "speakers": "Intervenants",
+    "coffeeBreak": "Pause café (15min)",
+    "lunchBreak": "Pause déjeuner (01h30min)",
+    "daySummary": "Synthèse de la journée",
+    "outdoorActivities": "Activités extérieures",
+    "backToTop": "Retour en haut",
+    "days": {
+      "monday19": "Lundi 19 Janvier 2026",
+      "tuesday20": "Mardi 20 Janvier 2026",
+      "wednesday21": "Mercredi 21 Janvier 2026",
+      "thursday22": "Jeudi 22 Janvier 2026",
+      "friday23": "Vendredi 23 Janvier 2026",
+      "monday26": "Lundi 26 Janvier 2026",
+      "tuesday27": "Mardi 27 Janvier 2026"
+    },
+    "content": {
+      "welcome": "Accueil et installation des participants",
+      "welcomeWords": "Mots de bienvenue",
+      "introduction": "Introduction et mots des Directions Générales Holding & DBS",
+      "roundTable": "Tour de table (RSSI)",
+      "session1": "Session de travail 1 : Présentation du Schéma Directeur Cyber Holding 2026 - 2030",
+      "session2": "Session de travail 2 : Bilan des activités Sécurité 2025 & perspectives 2026 (AFGB CM, AFGB GA & AFGB CI)",
+      "session3": "Session de travail 3 : Présentation du processus, des 20 sous-processus et 97 activités Cyber",
+      "training1": "Formation : Transformation Culturelle & Organisationnelle - Accompagner la mutation des pratiques, valeurs et postures",
+      "training2": "Formation : Exercice d'analyse des risques Sécurité - Cas d'utilisation",
+      "session4": "Session de travail 4 : Bilan des activités Sécurité 2025 & les perspectives 2026 (AFGB ML, AFGB MG, AFGB KM & AFGB GN)",
+      "masterclass1": "Masterclass 1 - Direction Audit & Inspection Générale",
+      "session5": "Session de travail 5 - Conformité réglementaire Cyber",
+      "session6": "Session de travail 6 : Démarche Sec By Design (Analyse des risques, Pentest, Recommandations)",
+      "session7": "Session de travail 7 : Démos Sécurité offensive - Hacking Ethique",
+      "workshop1": "Atelier 1 : Analyse des risques Sécurité",
+      "session8": "Session de travail 8 : Cartographie des risques IT/Cyber (Norme ISO/IEC 27005 : 2022)",
+      "workshop2": "Atelier 2 : Schéma Directeur des filiales",
+      "workshop3": "Atelier 3 : Schéma Directeur des filiales",
+      "session9": "Session de travail 9 : PCA Cyber",
+      "session10": "Session de travail 10 : Outils de sécurité DSSI",
+      "masterclass2": "Masterclass 2 : Outils et dispositifs Sécurité Cloud et Infra filiales",
+      "session11": "Session de travail 11 : Présentation de l'architecture de l'AD Groupe et suivi des recommandations",
+      "masterclass3": "Masterclass 3 : Sécurisation de l'Active Directory",
+      "workshop4": "Atelier 4 : Cybersécurité & IA - Partie 1",
+      "session12": "Session de travail 12 : Les rendez-vous Cyber DSSI Holding & RSSI Filiales",
+      "session13": "Session de travail 13 : Comitologie & pilotage SSI",
+      "masterclass4": "Masterclass 4 : Directions des opérations",
+      "masterclass5": "Masterclass 5 : Introduction à la norme ISO/IEC 27001 : 2022",
+      "workshop5": "Atelier 5 : Cybersécurité & IA - Partie 2",
+      "session14": "Session de travail 14: Synthèse des travaux du séminaire",
+      "finalWords": "Bilan et mot de fin de la DSSI",
+      "farewell": "Diner - Farwell (20h - 23h)"
+    }
+  },
+  "speakers": {
+    "title": "Intervenants",
+    "roles": {
+      "adamaOuattara": "Directeur Général Adjoint en charge des Fonctions Support - AFG Holding",
+      "ghimelleKaraboue": "Directrice de la Sécurité des Systèmes d'Information - AFG Holding",
+      "gabyNgongo": "Directeur Général - DBS",
+      "marcAndreEssi": "Directeur Audit et Inspection Générale - AFG Holding",
+      "ghislainMalan": "Directeur des Opérations - AFG Holding",
+      "raphaelTchomnou": {
+        "ceo": "CEO FOCUS RH",
+        "coach": "Coach, Formateur",
+        "speaker": "Conférencier International certifié John Maxwell"
+      }
+    }
+  },
+  "activities": {
+    "title": "Activités Extérieures",
+    "items": {
+      "jetski": "Jet Ski & Balade Lagunaire",
+      "beach": "Plage, Feu de Camp, Barbecue",
+      "museum": "Musée & Galerie",
+      "escape": "Escape Game",
+      "paintball": "Paintball"
+    },
+    "dates": {
+      "wed21": "Mercredi 21/01",
+      "fri23": "Vendredi 23/01",
+      "sat24": "Samedi 24/01",
+      "mon26": "Lundi 26/01"
+    }
+  },
+  "documents": {
+    "title": "Documents & Ressources",
+    "comingSoon": "Contenu en cours"
+  },
+  "notifications": {
+    "title": "Notifications & Rappels",
+    "comingSoon": "Contenu en cours"
+  },
+  "footer": {
+    "title": "Séminaire DSSI Holding 2026",
+    "dates": "Du 19 au 27 Janvier 2026",
+    "location": "Evannath Hôtel, Assinie - Cote d'Ivoire"
+  },
+  "common": {
+    "edition": "Edition 2026"
+  }
+}

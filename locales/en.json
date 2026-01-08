@@ -1,0 +1,147 @@
+{
+  "nav": {
+    "home": "Home",
+    "agenda": "Agenda",
+    "speakers": "Speakers",
+    "activities": "Activities",
+    "documents": "Documents",
+    "notifications": "Notifications"
+  },
+  "countdown": {
+    "comingSoon": "Coming Soon...",
+    "date": "19 Jan 2026 • 08:00",
+    "days": "Days",
+    "hours": "Hours",
+    "minutes": "Minutes",
+    "seconds": "Seconds"
+  },
+  "home": {
+    "title": "DSSI HOLDING SEMINAR",
+    "subtitle": "Cyber Governance and Transformation: Towards 2030",
+    "viewAgenda": "View agenda",
+    "meetSpeakers": "Meet Speakers",
+    "dates": "January 19 - 27, 2026",
+    "location": "Assinie, Ivory Coast",
+    "speakersCount": "6 speakers",
+    "strategicAxes": "Strategic Axes",
+    "strategicItem1": "- Strategic Plan 2026 - 2030",
+    "strategicItem2": "- 2026 Roadmap",
+    "strategicItem3": "- Cyber Governance",
+    "intensiveWorkshops": "Intensive Workshops",
+    "workshopItem1": "- Cyber Regulatory Compliance",
+    "workshopItem2": "- Sec By Design",
+    "workshopItem3": "- ISO 27005 - Risk Mapping",
+    "workshopItem4": "- TPRM",
+    "workshopItem5": "- IAM",
+    "workshopItem6": "- Ethical Hacking",
+    "workshopItem7": "- Cyber BCP",
+    "cohesionMoments": "Team Building",
+    "cohesionItem1": "- Team Building",
+    "cohesionItem2": "- Outdoor activities to strengthen bonds and team spirit.",
+    "locationSection": "Location",
+    "hotelName": "Evannath Hotel, Assinie - Ivory Coast",
+    "viewOnMaps": "View on Google Maps",
+    "backToTop": "Back to top"
+  },
+  "agenda": {
+    "title": "Agenda",
+    "schedule": "Schedule",
+    "program": "Program",
+    "speakers": "Speakers",
+    "coffeeBreak": "Coffee break (15min)",
+    "lunchBreak": "Lunch break (01h30min)",
+    "daySummary": "Day summary",
+    "outdoorActivities": "Outdoor activities",
+    "backToTop": "Back to top",
+    "days": {
+      "monday19": "Monday, January 19, 2026",
+      "tuesday20": "Tuesday, January 20, 2026",
+      "wednesday21": "Wednesday, January 21, 2026",
+      "thursday22": "Thursday, January 22, 2026",
+      "friday23": "Friday, January 23, 2026",
+      "monday26": "Monday, January 26, 2026",
+      "tuesday27": "Tuesday, January 27, 2026"
+    },
+    "content": {
+      "welcome": "Welcome and participant setup",
+      "welcomeWords": "Welcome words",
+      "introduction": "Introduction and words from General Management Holding & DBS",
+      "roundTable": "Round table (CISO)",
+      "session1": "Work session 1: Presentation of Cyber Strategic Plan Holding 2026 - 2030",
+      "session2": "Work session 2: Security activities review 2025 & perspectives 2026 (AFGB CM, AFGB GA & AFGB CI)",
+      "session3": "Work session 3: Presentation of the process, 20 sub-processes and 97 Cyber activities",
+      "training1": "Training: Cultural & Organizational Transformation - Supporting the evolution of practices, values and postures",
+      "training2": "Training: Security risk analysis exercise - Use case",
+      "session4": "Work session 4: Security activities review 2025 & perspectives 2026 (AFGB ML, AFGB MG, AFGB KM & AFGB GN)",
+      "masterclass1": "Masterclass 1 - Audit & General Inspection Department",
+      "session5": "Work session 5 - Cyber regulatory compliance",
+      "session6": "Work session 6: Sec By Design approach (Risk analysis, Pentest, Recommendations)",
+      "session7": "Work session 7: Offensive Security demos - Ethical Hacking",
+      "workshop1": "Workshop 1: Security risk analysis",
+      "session8": "Work session 8: IT/Cyber risk mapping (ISO/IEC 27005:2022 Standard)",
+      "workshop2": "Workshop 2: Subsidiaries Strategic Plan",
+      "workshop3": "Workshop 3: Subsidiaries Strategic Plan",
+      "session9": "Work session 9: Cyber BCP",
+      "session10": "Work session 10: DSSI security tools",
+      "masterclass2": "Masterclass 2: Cloud and Infrastructure Security tools and devices for subsidiaries",
+      "session11": "Work session 11: Group AD architecture presentation and recommendations follow-up",
+      "masterclass3": "Masterclass 3: Active Directory security",
+      "workshop4": "Workshop 4: Cybersecurity & AI - Part 1",
+      "session12": "Work session 12: Cyber meetings DSSI Holding & CISO Subsidiaries",
+      "session13": "Work session 13: Committee structure & ISS governance",
+      "masterclass4": "Masterclass 4: Operations Department",
+      "masterclass5": "Masterclass 5: Introduction to ISO/IEC 27001:2022 standard",
+      "workshop5": "Workshop 5: Cybersecurity & AI - Part 2",
+      "session14": "Work session 14: Seminar work synthesis",
+      "finalWords": "Summary and closing words from DSSI",
+      "farewell": "Dinner - Farewell (8pm - 11pm)"
+    }
+  },
+  "speakers": {
+    "title": "Speakers",
+    "roles": {
+      "adamaOuattara": "Deputy General Director in charge of Support Functions - AFG Holding",
+      "ghimelleKaraboue": "Information Systems Security Director - AFG Holding",
+      "gabyNgongo": "General Director - DBS",
+      "marcAndreEssi": "Audit and General Inspection Director - AFG Holding",
+      "ghislainMalan": "Operations Director - AFG Holding",
+      "raphaelTchomnou": {
+        "ceo": "CEO FOCUS RH",
+        "coach": "Coach, Trainer",
+        "speaker": "Certified International Speaker John Maxwell"
+      }
+    }
+  },
+  "activities": {
+    "title": "Outdoor Activities",
+    "items": {
+      "jetski": "Jet Ski & Lagoon Tour",
+      "beach": "Beach, Campfire, Barbecue",
+      "museum": "Museum & Gallery",
+      "escape": "Escape Game",
+      "paintball": "Paintball"
+    },
+    "dates": {
+      "wed21": "Wednesday 21/01",
+      "fri23": "Friday 23/01",
+      "sat24": "Saturday 24/01",
+      "mon26": "Monday 26/01"
+    }
+  },
+  "documents": {
+    "title": "Documents & Resources",
+    "comingSoon": "Content coming soon"
+  },
+  "notifications": {
+    "title": "Notifications & Reminders",
+    "comingSoon": "Content coming soon"
+  },
+  "footer": {
+    "title": "DSSI Holding Seminar 2026",
+    "dates": "January 19 to 27, 2026",
+    "location": "Evannath Hotel, Assinie - Ivory Coast"
+  },
+  "common": {
+    "edition": "2026 Edition"
+  }
+}
